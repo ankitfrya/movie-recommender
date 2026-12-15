@@ -1,0 +1,39 @@
+1. WHO DOES THE RANKER HELP?  (share of people with at least one hit in their top 10)
+
+     Group  People  Popularity %  Simple mix %  Ranker %  Ranker minus mix Clear winner?
+all people    4264          33.6          37.5      45.1               7.6        Ranker
+
+By how much they had rated before July 2022:
+
+          Group  People  Popularity %  Simple mix %  Ranker %  Ranker minus mix   Clear winner?
+  20-49 ratings     297          43.8          48.8      49.2               0.3 no clear winner
+  50-99 ratings     365          33.7          36.7      43.0               6.3          Ranker
+100-249 ratings    1001          31.9          37.5      45.3               7.8          Ranker
+   250+ ratings    2601          33.0          36.3      44.9               8.6          Ranker
+
+By how mainstream their taste is:
+
+           Group  People  Popularity %  Simple mix %  Ranker %  Ranker minus mix Clear winner?
+     niche taste    1422          24.0          27.4      35.7               8.4        Ranker
+      in between    1421          34.7          38.2      45.9               7.7        Ranker
+mainstream taste    1421          42.0          46.9      53.7               6.8        Ranker
+
+
+2. WHICH PARTS OF THE MODEL MATTER?  (retrained without each group of features)
+
+                                         HitRate@10  NDCG@10
+Full ranker (all features)                   0.4510   0.1215
+Without CF features                          0.4198   0.1085
+Without person features                      0.4496   0.1189
+Without movie features                       0.3830   0.1007
+Without genre match                          0.4550   0.1290
+Only list positions (no extra features)      0.3696   0.0940
+(reference) Simple 5 + 5 mix                 0.3748   0.0934
+
+
+3. WHERE DO THE RANKER'S 10 SUGGESTIONS COME FROM?
+    53.3%  both lists
+    34.3%  recent popularity only
+    12.4%  CF only
+
+Total time: 40s
