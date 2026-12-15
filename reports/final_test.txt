@@ -1,0 +1,18 @@
+
+2023-01-01  (test): 4,393 people, 313,146 rows (71 candidates each), 3.6% of candidates were liked later
+   people with at least one liked movie among all their candidates: 66.2%   <- the ceiling for any ranker
+   ...among the 50 recent-popularity candidates: 59.0%   | among the 50 CF candidates: 53.0%
+   check, hit rate of the top 10 alone:  recent popularity 38.2%   | item-item CF 31.1%
+
+Training on 1,304,252 rows from 4 cutoffs; testing on 313,146 rows for 4,393 people (13s)
+
+FINAL TEST, January to June 2023
+
+                            HitRate@10  Recall@10  NDCG@10 Coverage
+Recent popularity alone         0.3815     0.0767   0.1012     0.3%
+Item-item CF alone              0.3107     0.0534   0.0811    0.84%
+Simple mix (5 + 5)              0.4134     0.0832   0.1107    0.65%
+FINAL ranker (17 features)      0.4462     0.0939   0.1255    0.74%
+Lean ranker (for the demo)      0.4514     0.0941   0.1181    0.69%
+
+Total time: 32s
