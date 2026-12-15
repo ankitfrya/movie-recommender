@@ -1,0 +1,22 @@
+
+Judged on 2021-07-01  (trained on 1 earlier cutoff, 4,799 people)
+  Full (all features)              hit rate  38.1%   precision  7.3%
+  No genre match                   hit rate  37.9%   precision  7.3%   vs full: -0.2 points (give or take 0.7)
+  Lean (movie + list positions)    hit rate  37.5%   precision  7.0%   vs full: -0.6 points (give or take 0.8)
+
+Judged on 2022-01-01  (trained on 2 earlier cutoffs, 4,533 people)
+  Full (all features)              hit rate  42.2%   precision  7.7%
+  No genre match                   hit rate  41.6%   precision  7.5%   vs full: -0.6 points (give or take 0.6)
+  Lean (movie + list positions)    hit rate  40.3%   precision  7.0%   vs full: -1.8 points (give or take 0.7)
+
+Judged on 2022-07-01  (trained on 3 earlier cutoffs, 4,264 people)
+  Full (all features)              hit rate  45.1%   precision  8.5%
+  No genre match                   hit rate  45.5%   precision  8.6%   vs full: +0.4 points (give or take 0.6)
+  Lean (movie + list positions)    hit rate  45.3%   precision  8.3%   vs full: +0.2 points (give or take 0.8)
+
+AVERAGE OVER THE THREE SLICES
+  Full (all features)              hit rate  41.8%   precision  7.8%
+  No genre match                   hit rate  41.7%   precision  7.8%
+  Lean (movie + list positions)    hit rate  41.1%   precision  7.4%
+
+Total time: 50s
